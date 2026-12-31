@@ -1,0 +1,106 @@
+40-DATASET ADAPTIVE FIR BENCHMARK RESULTS
+=======================================
+
+Dataset title:
+40-Dataset Adaptive FIR Benchmark Results: CPU-FPGA Performance, Regression, and Workload Adaptation
+
+Source of data: Original data
+Execution: 40 reviewer-verified datasets; 100 trials/block/set; 4,000 trials/block; 1,960,000 total samples.
+Timer overhead: 0.0350 us
+CPU batch: 500x/trial
+Execution mode: Isolated single-path adaptive execution
+
+1. PER-DATASET EXECUTION TIMES
+------------------------------
+Set | Adaptive (ms) | Static CPU (ms) | Static FPGA (ms) | CPU speedup | FPGA speedup
+ 1  | 34.38 | 42.23 | 74.54 | 1.23x | 2.17x
+ 2  | 34.32 | 42.19 | 74.52 | 1.23x | 2.17x
+ 3  | 34.32 | 42.19 | 74.54 | 1.23x | 2.17x
+ 4  | 34.32 | 42.19 | 74.52 | 1.23x | 2.17x
+ 5  | 34.33 | 42.23 | 74.47 | 1.23x | 2.17x
+ 6  | 34.33 | 42.20 | 74.53 | 1.23x | 2.17x
+ 7  | 34.33 | 42.20 | 74.52 | 1.23x | 2.17x
+ 8  | 34.31 | 42.25 | 74.53 | 1.23x | 2.17x
+ 9  | 34.33 | 42.19 | 74.55 | 1.23x | 2.17x
+10  | 34.33 | 42.21 | 74.55 | 1.23x | 2.17x
+11  | 34.32 | 42.20 | 74.51 | 1.23x | 2.17x
+12  | 34.39 | 42.24 | 74.54 | 1.23x | 2.17x
+13  | 34.35 | 42.24 | 74.50 | 1.23x | 2.17x
+14  | 34.35 | 42.21 | 74.51 | 1.23x | 2.17x
+15  | 34.35 | 42.20 | 74.55 | 1.23x | 2.17x
+16  | 35.65 | 50.08 | 74.82 | 1.40x | 2.10x
+17  | 37.98 | 54.30 | 75.25 | 1.43x | 1.98x
+18  | 37.97 | 56.27 | 75.28 | 1.48x | 1.98x
+19  | 34.34 | 42.25 | 74.51 | 1.23x | 2.17x
+20  | 34.32 | 42.19 | 74.51 | 1.23x | 2.17x
+21  | 34.38 | 42.19 | 74.49 | 1.23x | 2.17x
+22  | 34.33 | 42.19 | 74.56 | 1.23x | 2.17x
+23  | 34.33 | 42.20 | 74.56 | 1.23x | 2.17x
+24  | 34.33 | 42.19 | 74.58 | 1.23x | 2.17x
+25  | 34.34 | 42.20 | 74.54 | 1.23x | 2.17x
+26  | 34.34 | 42.20 | 74.54 | 1.23x | 2.17x
+27  | 34.36 | 42.19 | 74.56 | 1.23x | 2.17x
+28  | 34.33 | 42.20 | 74.53 | 1.23x | 2.17x
+29  | 34.33 | 42.20 | 74.50 | 1.23x | 2.17x
+30  | 34.32 | 42.19 | 74.55 | 1.23x | 2.17x
+31  | 34.34 | 42.21 | 74.60 | 1.23x | 2.17x
+32  | 34.32 | 42.19 | 74.52 | 1.23x | 2.17x
+33  | 34.33 | 42.26 | 74.53 | 1.23x | 2.17x
+34  | 34.33 | 42.19 | 74.53 | 1.23x | 2.17x
+35  | 37.82 | 54.65 | 75.28 | 1.45x | 1.99x
+36  | 37.97 | 54.59 | 75.25 | 1.44x | 1.98x
+37  | 37.04 | 56.28 | 75.06 | 1.52x | 2.03x
+38  | 34.32 | 42.20 | 74.53 | 1.23x | 2.17x
+39  | 34.33 | 42.19 | 74.53 | 1.23x | 2.17x
+40  | 34.33 | 42.19 | 74.54 | 1.23x | 2.17x
+
+2. 40-DATASET GRAND SUMMARY
+---------------------------
+Trials per block: 4,000
+Total verified samples: 1,960,000
+
+N   | Verified samples | Errors | CPU mean +/- SD (us) | CPU P50 (us) | FPGA mean +/- SD (us) | FPGA P50 (us) | FPGA P95 (us) | FPGA P99 (us) | Throughput
+16  | 64,000           | 0      | 0.025 +/- 0.002      | 0.024        | 58.66 +/- 1.22         | 58.37         | 60.87         | 63.09         | 272.7 kS/s
+32  | 128,000          | 0      | 0.048 +/- 0.005      | 0.047        | 96.95 +/- 2.52         | 96.41         | 103.54        | 104.13        | 330.1 kS/s
+64  | 256,000          | 0      | 0.096 +/- 0.009      | 0.092        | 174.24 +/- 1.17        | 174.00        | 176.78        | 177.50        | 367.3 kS/s
+128 | 512,000          | 0      | 0.191 +/- 0.019      | 0.184        | 302.34 +/- 1.36        | 302.11        | 305.11        | 306.28        | 423.4 kS/s
+250 | 1,000,000        | 0      | 0.379 +/- 0.041      | 0.364        | 546.48 +/- 1.43        | 546.21        | 549.65        | 550.61        | 457.5 kS/s
+
+Sample reconciliation:
+40 sets x 100 trials x (16 + 32 + 64 + 128 + 250) = 1,960,000 samples.
+
+3. ORDINARY LEAST-SQUARES (OLS) REGRESSION
+------------------------------------------
+Model: T_fit(N) = 30.85 + 2.0696 * (N + 1) us
+R-squared: 0.998888
+
+N   | Measured (us) | Pure wire (us) | Driver overhead (us) | OLS fit (us) | Residual (us)
+16  | 58.66         | 34.00         | 24.66                | 66.03        | -7.37
+32  | 96.95         | 66.00         | 30.95                | 99.14        | -2.19
+64  | 174.24        | 130.00        | 44.24                | 165.37       | +8.87
+128 | 302.34        | 258.00        | 44.34                | 297.82       | +4.52
+250 | 546.48        | 502.00        | 44.48                | 550.31       | -3.83
+
+4. ISOLATED EXCLUSIVE ADAPTIVE EXECUTION
+----------------------------------------
+Configuration: 50 blocks/phase, N = 128
+
+Workload phase       | Static CPU (ms) | Static FPGA (ms) | Exclusive adaptive (ms) | Avg executed FPGA / CPU | Speedup
+Phase 1: Idle CPU    | 0.01            | 14.93            | 0.01                    | 0.0 / 50.0              | 1.01x vs CPU
+Phase 2: Moderate    | 3.08            | 14.93            | 3.08                    | 0.0 / 50.0              | 1.00x vs CPU
+Phase 3: Heavy       | 16.21           | 14.92            | 15.64                   | 5.5 / 44.5              | 1.04x vs CPU
+Phase 4: Extreme     | 24.73           | 14.92            | 15.90                    | 45.0 / 5.0              | 1.56x vs CPU
+Phase 5: Back to idle| 0.01            | 14.92            | 0.18                    | 0.6 / 49.4              | 0.04x vs CPU
+
+Cumulative (250 blocks):
+Static CPU: 44.03 ms
+Static FPGA: 74.63 ms
+Exclusive adaptive: 34.80 ms
+Overall speedup: 1.27x versus CPU; 2.14x versus FPGA
+
+NOTES
+-----
+- Values are transcribed from the benchmark output supplied in the conversation.
+- Per-set speedup columns reproduce the reported rounded values.
+- Summary tables and regression values are reproduced as reported.
+- This text file documents the reported benchmark results; it does not independently validate experimental methodology or raw trial-level observations.
